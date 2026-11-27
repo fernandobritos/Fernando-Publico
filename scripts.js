@@ -3,7 +3,7 @@ const propiedades = [
         id: 1,
         titulo: "Casa en Esquina - Cerrito y Charruas",
         precio: "$11.000",
-        imagen: "img/Alquiler4.png",
+        imagen: "img/Alquiler4.PNG",
         caracteristicas: ["Living comedor", "2 dormitorios", "Cocina", "Baño"],
         descripcion: "Excelente oportunidad de alquiler, ideal para quienes buscan comodidad y una buena ubicación a un precio accesible."
     },
@@ -19,7 +19,7 @@ const propiedades = [
         id: 3,
         titulo: "Apartamento Pleno Centro - Edificio Máscolo",
         precio: "$22.000 + GC",
-        imagen: "img/Alquiler2.png",
+        imagen: "img/Alquiler2.PNG",
         caracteristicas: ["Amplio living", "Comedor independiente", "3 dormitorios", "Cocina", "2 baños", "Amplio balcón"],
         descripcion: "¡Excelente oportunidad para vivir en pleno centro de la ciudad! Ubicación privilegiada con fácil acceso a comercios y servicios."
     },
@@ -27,7 +27,7 @@ const propiedades = [
         id: 4,
         titulo: "Próximamente - Rep. de Bolivia y Joaquín Suárez",
         precio: "$12.500 / $14.500",
-        imagen: "img/Alquiler3.png",
+        imagen: "img/Alquiler3.PNG",
         caracteristicas: ["Apartamentos de 1 y 2 dormitorios", "Unidades en planta baja y planta alta", "Patio", "Balcón", "Entrada compartida para vehículos", "Construcción a estrenar"],
         descripcion: "En Guillen Zanoniani Inmobiliaria te presentamos estos modernos apartamentos de 1 y 2 dormitorios, próximos a finalizar su construcción."
     },
@@ -35,7 +35,7 @@ const propiedades = [
         id: 5,
         titulo: "Apartamento - Av. San Martín y Vizconde de Mauá",
         precio: "$13.000 + GC $2.600",
-        imagen: "img/Alquiler5.png",
+        imagen: "img/Alquiler5.PNG",
         caracteristicas: ["Living comedor", "3 dormitorios", "Cocina", "Baño", "Lavadero"],
         descripcion: "Hermoso apartamento con ambientes cómodos, buena iluminación natural y una excelente vista. Ideal para toda la familia."
     }
